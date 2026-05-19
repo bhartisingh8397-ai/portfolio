@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharti | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Bharti - Full Stack Developer Fresher skilled in Python, Flask, FastAPI, React, and Next.js.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">B<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact" class="btn-outline">Hire Me</a></li>
+                    <li><a href="#" id="themeToggle" class="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></a></li>
+                </ul>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="glitch-text" data-text="BHARTI">BHARTI</h1>
+                    <h2 class="role">Full Stack Developer</h2>
+                    <p class="summary">
+                        Motivated and detail-oriented Full Stack Developer Fresher. I build scalable web applications and implement efficient, user-friendly software solutions.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        <a href="{{ url_for('static', filename='Bharti_Resume-v2.pdf') }}" class="btn btn-outline" download><i class="fas fa-download"></i> Resume</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/bhartisingh8397-ai" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/bharti-singh-0910b8410" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-anim">
+            <div class="container">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="about-content glass-card">
+                    <div class="about-text">
+                        <p>
+                            I am a passionate Full Stack Developer with strong knowledge of modern web development technologies including <strong>HTML, CSS, JavaScript, Python Flask, FastAPI, MySQL, PostgreSQL, and Next.js</strong>. 
+                        </p>
+                        <p>
+                            Adept at leveraging AI tools and prompt engineering to accelerate development. I thrive in team environments and am dedicated to continuous learning and solving complex problems with object-oriented programming principles.
+                        </p>
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>bhartisingh8397@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+91 9050583424</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-anim">
+            <div class="container">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card">
+                        <h3>Frontend</h3>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Next.js</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3>Backend</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">OOPS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass-card">
+                        <h3>Database & Tools</h3>
+                        <div class="tags">
+                            <span class="tag">MySQL</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">AI Tools</span>
+                            <span class="tag">Prompt Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-anim">
+            <div class="container">
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <h3>Watch Party</h3>
+                            <p class="subtitle">Co-Video Streaming Platform</p>
+                            <p class="description">
+                                Developed a real-time co-video streaming platform using Python Flask. Implemented synchronized video playback controls, live chat functionality, and live reaction features to enhance user interaction and engagement. Designed backend APIs and managed database integration for seamless performance.
+                            </p>
+                            <div class="project-tech tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Real-Time</span>
+                            </div>
+                            <a href="https://github.com/bhartisingh8397-ai/Watch-Party.git" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> View Repository</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <h3>Personal Portfolio</h3>
+                            <p class="subtitle">Premium Full Stack Portfolio</p>
+                            <p class="description">
+                                Designed and developed a professional, responsive personal portfolio website with a custom Midnight & Emerald UI theme. Implemented a fully functional backend using Flask and SQLite to handle and store contact form submissions. Features smooth micro-interactions, dark/light mode toggle, and custom mouse cursors.
+                            </p>
+                            <div class="project-tech tags">
+                                <span class="tag">HTML/CSS/JS</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">SQLite</span>
+                            </div>
+                            <a href="https://github.com/bhartisingh8397-ai/portfolio" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> View Repository</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card glass-card">
+                        <div class="project-content">
+                            <h3>PDF Data Extractor</h3>
+                            <p class="subtitle">Python Automation Script</p>
+                            <p class="description">
+                                Developed a robust Python script to extract and parse textual data from PDF files. Leveraged libraries like pdfminer.six and pypdf to handle complex document layouts, enabling seamless conversion of resume PDFs into structured text formats.
+                            </p>
+                            <div class="project-tech tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">pdfminer.six</span>
+                                <span class="tag">pypdf</span>
+                            </div>
+                            <a href="https://github.com/bhartisingh8397-ai/PDF-Extractor" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> View Repository</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section scroll-anim">
+            <div class="container">
+                <h2 class="section-title">Education & <span>Strengths</span></h2>
+                <div class="edu-str-grid">
+                    <div class="education glass-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h4>Bachelor of Computer Applications (BCA)</h4>
+                                <p class="institute">Deenbandhu Chhotu Ram University of Science and Technology (DCRUST)</p>
+                                <p class="year">2023 – 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strengths glass-card">
+                        <h3><i class="fas fa-dumbbell"></i> Strengths</h3>
+                        <ul class="strength-list">
+                            <li><i class="fas fa-check-circle"></i> Strong understanding of OOPS concepts</li>
+                            <li><i class="fas fa-check-circle"></i> Quick learner and problem solver</li>
+                            <li><i class="fas fa-check-circle"></i> Effective utilization of AI tools & Prompt Engineering</li>
+                            <li><i class="fas fa-check-circle"></i> Team collaboration and communication</li>
+                            <li><i class="fas fa-check-circle"></i> Deep passion for web development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-anim">
+            <div class="container">
+                <h2 class="section-title">Get in <span>Touch</span></h2>
+                <div class="contact-container glass-card">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Hello Bharti, I'd like to discuss..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-socials">
+                <a href="https://github.com/bhartisingh8397-ai" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/bharti-singh-0910b8410" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; <span id="year"></span> Bharti. All rights reserved.</p>
+            <p class="declaration">Declaration: I hereby declare that the information provided above is true to the best of my knowledge.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
