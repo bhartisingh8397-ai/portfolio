@@ -109,6 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.innerHTML = originalBtnText;
             submitBtn.disabled = false;
         }
+    });
     // Theme Toggle
     const themeToggle = document.getElementById('themeToggle');
     const body = document.body;
